@@ -1,0 +1,63 @@
+name: art4hope
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 3.0.0+6
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.3
+  cloud_firestore: ^4.5.0
+  image_picker: ^1.0.4
+  firebase_storage: ^11.0.16
+  http: ^0.13.6
+  path: ^1.8.3
+  cupertino_icons: ^1.0.8
+  english_words: ^4.0.0
+  confetti: ^0.7.0
+  csv: ^5.0.2
+  path_provider: ^2.1.1
+  intl: ^0.18.0 
+  cached_network_image: ^3.3.0    
+  readmore: ^2.2.0       
+  like_button: ^2.0.5             
+  uuid: ^3.0.7
+  url_launcher: ^6.2.5
+  dropdown_search: ^5.0.6
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_icons:
+   android: true
+   ios: true
+   image_path: "assets/logo.png" 
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo.png" 
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/feature_graphic_1024x500.png
+    - assets/Imgs/ridinghorses.webp
+    - assets/Imgs/painting.jpg
+    - assets/Imgs/picnic.jpg
+    - assets/Imgs/emily.jpeg
+    - assets/Imgs/sarah.jpeg
+    - assets/Imgs/william.jpeg
+    - assets/Imgs/david.jpeg
+    - assets/Imgs/john.webp
